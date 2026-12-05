@@ -18,3 +18,6 @@
 .tm-rule{border-top:1px solid var(--tm-line);margin:30px 0 0;padding:26px 0 0}.tm-rule p{max-width:65ch}.tm-note{font-size:.9rem}.tm-content details{padding:.75rem 0;border-bottom:1px solid var(--tm-line)}.tm-content summary{font-weight:750;cursor:pointer;min-height:35px}
 @media(max-width:600px){.tm-header .tm-nav{flex-direction:column;align-items:flex-start;gap:5px;padding:10px 0 4px}.tm-mainlinks{gap:.15rem .45rem}.tm-mainlinks a{font-size:.8rem;padding-inline:.18rem}.tm-footer .tm-footgrid{grid-template-columns:1fr 1fr}.tm-footgrid>div:first-child{grid-column:1/-1}.tm-grid{grid-template-columns:1fr}.tm-panel .tm-action{width:100%}}
 @media(max-width:350px){.tm-mainlinks{gap:0 .28rem}}
+
+/* Original Tinman’s label script */
+.tm-wordmark,.tm-footer .tm-wordmark{display:inline-flex;flex-direction:column;align-items:center;gap:0;vertical-align:middle}.tm-wordmark .tm-script-logo{display:block;width:85px;height:60px;object-fit:contain}.tm-wordmark span{margin-top:0}.tm-footer .tm-wordmark .tm-script-logo{width:74px;height:52px}
