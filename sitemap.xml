@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://tinman-beard-site.vercel.app/</loc></url>
-  <url><loc>https://tinman-beard-site.vercel.app/beard-oil.html</loc><lastmod>2026-12-05</lastmod><image:image><image:loc>https://tinman-beard-site.vercel.app/photos/black-oil.jpg</image:loc></image:image><image:image><image:loc>https://tinman-beard-site.vercel.app/photos/white-oil.jpg</image:loc></image:image></url>
+  <url><loc>https://tinman-beard-site.vercel.app/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://tinman-beard-site.vercel.app/beard-oil.html</loc><lastmod>2026-12-07</lastmod><image:image><image:loc>https://tinman-beard-site.vercel.app/photos/black-oil.jpg</image:loc></image:image><image:image><image:loc>https://tinman-beard-site.vercel.app/photos/white-oil.jpg</image:loc></image:image></url>
   <url><loc>https://tinman-beard-site.vercel.app/how-to-use-beard-oil.html</loc></url>
-  <url><loc>https://tinman-beard-site.vercel.app/beard-care-gifts.html</loc><lastmod>2026-12-05</lastmod><image:image><image:loc>https://tinman-beard-site.vercel.app/photos/balm-brush.jpg</image:loc></image:image></url>
+  <url><loc>https://tinman-beard-site.vercel.app/beard-care-gifts.html</loc><lastmod>2026-12-07</lastmod><image:image><image:loc>https://tinman-beard-site.vercel.app/photos/balm-brush.jpg</image:loc></image:image></url>
   <url><loc>https://tinman-beard-site.vercel.app/shop.html</loc><lastmod>2026-12-05</lastmod><image:image><image:loc>https://tinman-beard-site.vercel.app/photos/black-lineup.jpg</image:loc></image:image><image:image><image:loc>https://tinman-beard-site.vercel.app/photos/white-lineup.jpg</image:loc></image:image></url>
   <url><loc>https://tinman-beard-site.vercel.app/about.html</loc></url>
   <url><loc>https://tinman-beard-site.vercel.app/help.html</loc></url>
